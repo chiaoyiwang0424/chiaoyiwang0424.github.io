@@ -6,21 +6,17 @@ redirect_from:
   - /about/
   - /about.html
 ---
-<b>🔍 I am actively seeking full-time research or industry positions starting in Summer 2026.</b>
+I am a Postdoctoral Scholar in the Department of Bioengineering at the University of Washington (UW), working with Prof. [Patrick M. Boyle](https://cardsslab.org/people/patrick-m-boyle/) in the [Cardiac Systems Simulation (CardSS) Lab](https://cardsslab.org/). My current research focuses on developing AI-driven approaches for early cardiomyopathy risk prediction among childhood cancer survivors by identifying subtle changes in cardiac structure and function from longitudinal echocardiographic videos before clinical diagnosis.
 
-I recently earned my Ph.D. in Bioengineering at [University of Maryland College Park](https://bioe.umd.edu/), where I worked with Prof. [Yang Tao](https://bioe.umd.edu/clark/faculty/222/Yang-Tao) in the [Bio-imaging and Machine Vision Lab](https://taolab.umd.edu/). I received my M.S. degrees from the Graduate Institue of Biomedical Electronics and Bioinformatics at National Taiwan University, where I was advised by Prof. [Kung-Bin Sung](https://www.ee.ntu.edu.tw/bio1.php?teacher_id=945010) in [Biomedical Optical Spectroscopy and Imaging lab](https://homepage.ntu.edu.tw/~kbsung/). I earned my B.S. degree in Electrical Engineering from National Taiwan University.
+I earned my Ph.D. in Bioengineering from the [University of Maryland College Park](https://bioe.umd.edu/), where I worked with Prof. [Yang Tao](https://bioe.umd.edu/clark/faculty/222/Yang-Tao) in the [Bio-imaging and Machine Vision Lab](https://taolab.umd.edu/). I received my M.S. degrees from the Graduate Institue of Biomedical Electronics and Bioinformatics at National Taiwan University, where I was advised by Prof. [Kung-Bin Sung](https://www.ee.ntu.edu.tw/bio1.php?teacher_id=945010) in [Biomedical Optical Spectroscopy and Imaging lab](https://homepage.ntu.edu.tw/~kbsung/). I earned my B.S. degree in Electrical Engineering from National Taiwan University.
 
 
 Research Overview
 ======
-My research focuses on <strong>multimodal AI</strong>, <strong>computer vision</strong>, <strong>machine learning</strong>, and <strong>human-centered sensing</strong>. I am particulrly interested in devloping machine learning frameworks that integrate imagining, video, wearable sensors, and multivariate time-series to better understand complex real-world, healthcare and biological systems. 
+My research focuses on <strong>multimodal AI</strong>, <strong>computer vision</strong>, <strong>machine learning</strong>, and <strong>human-centered sensing</strong>. I am particularly interested in developing robust and generalizable machine learning frameworks that integrate diverse data modalities, including imaging, video, wearable sensor signals, and multivariate time-series data, to better understand complex human, biological, and real-world systems. My overarching goal is to transform heterogeneous sensing data into meaningful insights that enable quantitative assessment, predictive modeling, and intelligent decision-making, with a particular emphasis on healthcare and biomedical applications.
 
 My work spans biomedical imaging, egocentric sensing, multimodal data fusion, generative AI, and autonomous systems, with an emphasis on building robust benchmark datasets, simulation platforms, and deployable AI pipelines. My technical expertise includes image registration, segmentation, detection and tracking, pose estimation, multimodal representation learning, foundation models (e.g., DINO), generative modeling (e.g., GANs), LLM-based frameworks, and deep learning for 2D/3D imaging and temporal data. Representative projects include:
 
-
-<!--
-My research focuses on applying <strong>machine learning and computer vision to biomedical imaging and signal processing</strong>. My goal is to enhance the efficiency and accessibility of applications such as medical diagnosis, therapeutic monitoring, and bioengineering systems. To achieve this vision, I have worked across a diverse range of domains, as outlined below:
--->
 
 <div style="font-size: 0.9em; margin-top: 0; margin-bottom: 20px;">
 <strong>&bull; Multimodal AI & Human-Centered Sensing:</strong> <a href="#egofall">EgoFall</a> (ICASSP 2024; TNSRE 2025), <a href="#autocompose">AutoComPose</a> (ICCV 2025)<br>
